@@ -1,0 +1,12 @@
+# Python 3.12. See README.md for selecting the CPU or CUDA 12.1 PyTorch wheels.
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.4.3
+scipy==1.17.1
+Pillow==12.1.1
+networkx==3.6.1
+PyYAML==6.0.3
+setuptools==70.2.0
+tdigest==0.5.2.2
+MRFI==2.0.0
+plinio @ git+https://github.com/eml-eda/plinio.git@3d6b5e08b3c7d861620ecc9ab25bff82852f8c7c
